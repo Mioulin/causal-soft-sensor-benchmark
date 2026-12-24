@@ -1,14 +1,6 @@
 # Causal soft-sensor benchmark
 
-## Public consulting demonstrator
-
-This repository is a public prototype illustrating the approach for my confidential internal consulting projects. It is intended to demonstrate methodology, engineering practice and evaluation discipline. It is not a release of a client implementation.
-
-**Demonstrated approach:** Testing information availability, hybrid forecasting and uncertainty under process shift before applying a predictive system to operational data.
-
-All reported measurements belong to the public synthetic experiments in this repository. They are not client results, production performance or evidence of deployment. Client identities, data, requirements, proprietary code and commercial outcomes are not disclosed. The prototype preserves its measured failures and limitations so that the approach can be reviewed independently.
-
-See [consulting context and scope](docs/consulting_context.md).
+Independent research on original synthetic data.
 
 [![tests](https://github.com/Mioulin/causal-soft-sensor-benchmark/actions/workflows/tests.yml/badge.svg)](https://github.com/Mioulin/causal-soft-sensor-benchmark/actions/workflows/tests.yml)
 
